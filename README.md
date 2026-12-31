@@ -20,7 +20,7 @@ I mostly work with Python, Django and FastAPI, on things like high-volume data i
 ### Projects
 
 - **[StockAI](https://github.com/tyagi-sam/StockAI):** AI-assisted stock analysis app built with FastAPI, React, PostgreSQL and Docker ([live demo](https://stockai-frontend-ohs3.onrender.com), which can take about 50 seconds to wake up)
-- **[LLD-py](https://github.com/tyagi-sam/LLD-py):** low-level design problems in Python, including BookMyShow and Tic-Tac-Toe
+
 
 ### Contact
 
